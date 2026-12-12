@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <!-- Change this if your game is installed somewhere else -->
+    <GamePath>E:\SteamLibrary\steamapps\common\Gorilla Tag</GamePath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="$(GamePath)\BepInEx\core\BepInEx.dll">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="$(GamePath)\Gorilla Tag_Data\Managed\*.dll"
+               Exclude="$(GamePath)\Gorilla Tag_Data\Managed\mscorlib.dll;$(GamePath)\Gorilla Tag_Data\Managed\netstandard.dll;$(GamePath)\Gorilla Tag_Data\Managed\System*.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
